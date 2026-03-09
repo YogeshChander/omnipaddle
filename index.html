@@ -28,16 +28,19 @@
     }
 
     .app-icon {
-      width: 88px;
-      height: 88px;
-      border-radius: 22px;
+        width: 88px;
+        height: 88px;
+        border-radius: 22px;
+        margin: 0 auto 20px;
+        /* ✅ Remove gradient, just center the image */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+      /* 
       background: linear-gradient(135deg, #FF5722, #FF8A65);
-      margin: 0 auto 20px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       font-size: 42px;
-      box-shadow: 0 8px 24px rgba(255,87,34,0.35);
+      box-shadow: 0 8px 24px rgba(255,87,34,0.35); */
     }
 
     h1 {
@@ -109,7 +112,11 @@
 
   <!-- State 2: App not installed -->
   <div class="state" id="state-not-installed">
-    <div class="app-icon">🏓</div>
+    <div class="app-icon"><img
+    src="ic_launcher.png"
+    alt="OmniPaddle"
+    style="width:60px; height:60px; border-radius:12px; object-fit:cover;"
+  /></div>
     <h1>App Not Installed</h1>
     <p>
       OmniPaddle is not installed<br/>on your device.<br/><br/>
@@ -125,14 +132,22 @@
 
   <!-- State 3: Opened successfully -->
   <div class="state" id="state-opened">
-    <div class="app-icon">✅</div>
+    <div class="app-icon"><img
+    src="ic_launcher.png"
+    alt="OmniPaddle"
+    style="width:60px; height:60px; border-radius:12px; object-fit:cover;"
+  /></div>
     <h1>App Opened!</h1>
     <p>OmniPaddle has launched on<br/>your device.</p>
   </div>
 
   <!-- State 4: Desktop -->
   <div class="state" id="state-desktop">
-    <div class="app-icon">📱</div>
+    <div class="app-icon"><img
+    src="ic_launcher.png"
+    alt="OmniPaddle"
+    style="width:60px; height:60px; border-radius:12px; object-fit:cover;"
+  /></div>
     <h1>Open on Mobile</h1>
     <p>Please open this link on your<br/>Android or iOS device.</p>
     <a id="btn-play"  href="#" class="btn btn-primary"  style="margin-bottom:10px">
